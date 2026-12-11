@@ -1,1 +1,8 @@
 # SCrape-Jobsite
+Je dois trouver un stage de fin d'études en data à partir de mars 2027.
+Cet outil collecte automatiquement les offres de **Data Analyst** et de
+**Business Analyst** publiées sur l'APEC, pour que je puisse repérer les
+nouvelles offres rapidement et postuler parmi les premières.
+
+**Question :** quelles nouvelles offres de Data Analyst / Business Analyst
+sont publiées, où, par quelles entreprises, et lesquelles sont des stages ?
