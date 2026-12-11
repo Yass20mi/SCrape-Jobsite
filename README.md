@@ -6,3 +6,6 @@ nouvelles offres rapidement et postuler parmi les premières.
 
 **Question :** quelles nouvelles offres de Data Analyst / Business Analyst
 sont publiées, où, par quelles entreprises, et lesquelles sont des stages ?
+
+<img width="395" height="148" alt="image" src="https://github.com/user-attachments/assets/d2a79c10-6af3-46f2-b9c8-cda0925927ec" />
+
